@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h1 class="logo"> TOY <span> WORLD </span></h1>
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#products">PRODUCTS</a>
+            <button id="cart-btn">CART (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Fun and Learning Toys for every young age kids!</h2>
+        <p>Explore action figures, RC cars , and piuzzles at affordable prices.</p>
+        <a href="#products" class="btn">Explore Toys</a>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>Our Featured Toys</h2>
+        <div class="product-grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=400" alt="RC Car">
+                <h3>Turbo RC racing car</h3>
+                <p class="price"> Rs.2,500</p>
+                <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=400" alt="Building Blocks">
+                <h3>Creative Building Blocks</h3>
+                <p class="price">Rs.1,800</p>
+                <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400" alt="Plastic Toyss">
+                <h3>Realistic plastic Toys</h3>
+                <p class="price">Rs.1,500</p>
+                <button  class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ToyWorld Pakistan. All rights are reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
